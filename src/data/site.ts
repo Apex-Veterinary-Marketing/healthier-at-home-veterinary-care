@@ -80,32 +80,30 @@ export interface SiteInfo {
 // so components/pages have something real to render while the skeleton is
 // being built and reviewed.
 export const siteInfo: SiteInfo = {
-  practiceName: "[Practice Name]",
-  phoneNumber: "(000) 000-0000",
-  email: "hello@example.com",
-  address: "123 Main St",
-  addressLine2: "[City, ST 00000]",
+  // From the live Webflow site (healthierathome.org) — Practice Information CMS item, footer and nav.
+  // Fully mobile practice: the live site shows no street address (Address field empty), so none is published here.
+  practiceName: "Healthier At Home Veterinary Care",
+  phoneNumber: "(937) 300-0635",
+  callTrackingNumber: "+19372888109", // every tel: link on the live site dials this number
+  email: "hah@hsdayton.org",
+  addressLine2: "Dayton, OH",
+  addressLocality: "Dayton",
+  addressRegion: "OH",
+  mobileVet: true,
+  showStreetAddress: false,
+  serviceAreaOfCoverage: "Dayton",
   bookingUrl: "/appointment-request",
-  bookingLabel: "Book Now",
-  cityState: "[City, ST]",
-  hours: "<p>Mon&ndash;Fri: 8am&ndash;6pm<br>Sat: 9am&ndash;1pm<br>Sun: Closed</p>",
-  // Exactly 160 characters — replace during client intake with real copy.
-  footerAbout:
-    "[Practice Name] provides compassionate, high-quality veterinary care for dogs, cats, and other companion animals throughout [City, ST] and the surrounding area.",
-  // Example values — replace during client intake. Kept non-empty (same
-  // reasoning as the other placeholder fields above) so ReputationWidget's
-  // "leave a public review" stage actually has links to render instead of
-  // silently filtering all three out.
-  googleReviewsLink: "https://g.page/r/example/review",
-  facebookReviewsLink: "https://www.facebook.com/example/reviews",
-  yelpReviewLink: "https://www.yelp.com/biz/example",
-  googleRating: 4.8, // example value — matches the real V2 export's placeholder rating
-  googleReviewCount: 120, // example value only, not sourced from anywhere real
-  url: "https://example.com", // REPLACE with the real domain before launch — see the field comment above
-  // Placeholder mark + wordmark (scripts/generate-logo-placeholders.mjs) —
-  // proves Header's crossfade renders end-to-end. REPLACE both with the
-  // client's real logo files before launch (same public/ paths, or update
-  // these to point at new ones).
-  logoWhite: "/logo-white.svg",
-  logoColor: "/logo-color.svg",
+  bookingLabel: "Appointment Request",
+  cityState: "Dayton, OH",
+  businessSchemaType: "VeterinaryCare",
+  businessDescription: "Healthier At Home Veterinary Care is a fully mobile veterinary service serving Dayton, Ohio, providing compassionate in-home care for pets.",
+  hours: "<p>Phone Lines: Monday–Friday 10:00 AM – 5:00 PM<br>Mobile Vet Services: Wednesday–Thursday, 9:00 AM – 5:00 PM</p>",
+  openingHoursSpecification: [
+    { dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "10:00", closes: "17:00" },
+  ],
+  footerAbout: "Healthier At Home Veterinary Care is a fully mobile veterinary service serving Dayton, Ohio, providing compassionate in-home care for pets.",
+  googleWidgetId: "ChIJoVRdDVomdUcROPWLBVOmi8g",
+  url: "https://healthierathome.org",
+  logoWhite: "/images/site/69d663171482edb19c5044f7_F1_Wordmark_Moss_Reseda_Healthier-at-HometransV2.png",
+  logoColor: "/images/site/6994882a51d712ab07e315d9_F1_Wordmark_Moss_Reseda_Healthier-at-Hometrans-ver.png",
 };

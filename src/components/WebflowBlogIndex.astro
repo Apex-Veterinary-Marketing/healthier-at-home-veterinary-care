@@ -1,0 +1,31 @@
+---
+// /blog and /blog/page/N in the live Webflow markup: the list shows the 10 most recent posts, 2 per page,
+// with Webflow's Previous/Next pagination (live: ?3466fc2e_page=N, redirected here by the script below).
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { getAllPosts } from "../lib/data/blog";
+import { getSiteInfo } from "../lib/data/site";
+import { webflowPages, prepare } from "../lib/webflow";
+import { indexTemplate, card, pager, BLOG_LIMIT, BLOG_PER_PAGE } from "../lib/webflowBlog";
+
+interface Props { page: number }
+const { page } = Astro.props;
+const meta = webflowPages["/blog"];
+const site = await getSiteInfo();
+const listed = (await getAllPosts()).slice(0, BLOG_LIMIT);
+const total = Math.max(1, Math.ceil(listed.length / BLOG_PER_PAGE));
+const posts = listed.slice((page - 1) * BLOG_PER_PAGE, page * BLOG_PER_PAGE);
+const cards = (await Promise.all(posts.map((p) => card(p)))).join("");
+const html = prepare(indexTemplate.replace("<!--WF:POSTS-->", cards).replace("<!--WF:PAGER-->", pager(page, total)), site, page === 1 ? "/blog" : Astro.url.pathname);
+---
+
+<BaseLayout title={meta.title} titleTemplate="full" description={meta.description} wfPageId={meta.pageId} webPage={{ "@type": "CollectionPage" }}>
+  {page === 1 && (
+    <script is:inline>
+      (function () {
+        var m = location.search.match(/[?&]3466fc2e_page=(\d+)/);
+        if (m && +m[1] > 1) location.replace("/blog/page/" + Math.min(+m[1], 5));
+      })();
+    </script>
+  )}
+  <Fragment set:html={html} />
+</BaseLayout>

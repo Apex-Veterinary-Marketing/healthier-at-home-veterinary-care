@@ -1,0 +1,14 @@
+---
+import WebflowBlogIndex from "../../../components/WebflowBlogIndex.astro";
+import { getAllPosts } from "../../../lib/data/blog";
+import { BLOG_LIMIT, BLOG_PER_PAGE } from "../../../lib/webflowBlog";
+
+export async function getStaticPaths() {
+  const listed = Math.min((await getAllPosts()).length, BLOG_LIMIT);
+  const total = Math.ceil(listed / BLOG_PER_PAGE);
+  return Array.from({ length: Math.max(0, total - 1) }, (_, i) => ({ params: { page: String(i + 2) } }));
+}
+const page = Number(Astro.params.page);
+---
+
+<WebflowBlogIndex page={page} />

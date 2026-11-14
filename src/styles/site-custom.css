@@ -1,0 +1,49 @@
+/* Site-wide custom code from the Webflow project settings (head code), ported as-is.
+   Values that the token contract treats as literals (colors, timings) are not used here. */
+
+html {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  font-smooth: always;
+}
+
+/* Header mobile call button fix */
+.nav-call-desktop .button {
+  padding: .5em 0;
+  font-size: 1.125em;
+}
+.nav-actions-contact-mobile .button {
+  padding: 1em 1em;
+  font-size: .9em;
+}
+
+/* Custom bullets: alternating paw icons */
+.services-content-rt ul, .content-rt ul {
+  padding-left: .5em;
+  list-style: none;
+}
+.services-content-rt ul li, .content-rt ul li {
+  position: relative;
+  padding-left: 2em;
+  list-style: none;
+  vertical-align: top;
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+.services-content-rt ul li:before, .content-rt ul li:before {
+  content: url('/images/site/69949115a16f7bc9faed7ade_template-bullet-paw-HH-01.svg');
+  position: absolute;
+  top: -0.375em;
+  bottom: auto;
+  left: 0;
+  right: auto;
+  font-weight: bold;
+  font-size: 2em;
+  width: .6em;
+}
+.services-content-rt ul li:nth-child(odd)::before, .content-rt ul li:nth-child(odd)::before {
+  content: url('/images/site/699491163e514da7992c9768_template-bullet-paw2-HH-01.svg');
+}
+
+/* Astro renders <main> around each page's sections; keep it out of the layout. */
+main#main-content { display: contents; }
