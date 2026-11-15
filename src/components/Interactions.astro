@@ -623,10 +623,10 @@ const data = JSON.stringify({ events: ix2.events, actionLists: ix2.actionLists }
     });
   });
 
-  // Google reviews pill (footer embed): same API call as the live site
+  // Google reviews pill (footer embed): same API call (and place id) as the live site
   const reviews = document.getElementById("reviews-container");
   if (reviews) {
-    fetch("https://vetmarketing.googlewidget.com/api/reviews/ChIJAQBAnwP1DogRIEJsCocc_m4")
+    fetch("https://vetmarketing.googlewidget.com/api/reviews/ChIJoVRdDVomdUcROPWLBVOmi8g")
       .then((r) => r.text())
       .then((html) => { reviews.innerHTML = html; })
       .catch(() => {});
