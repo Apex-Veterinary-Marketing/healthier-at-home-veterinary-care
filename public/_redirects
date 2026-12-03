@@ -1,0 +1,18 @@
+# Permanent (301) redirects, served by Cloudflare Workers static assets before any page.
+# Generated 2026-12-03: the removed Webflow utility pages (the Webflow site has no 301s of its own).
+# Each old path is listed with and without the trailing slash. scripts/redirect-stubs.mjs also writes
+# a meta-refresh page for each one at build time, for hosts that ignore this file (GitHub Pages).
+/practice-information/practice / 301
+/practice-information/practice/ / 301
+/practice-social-links/facebook / 301
+/practice-social-links/facebook/ / 301
+/practice-social-links/google / 301
+/practice-social-links/google/ / 301
+/staff/staff / 301
+/staff/staff/ / 301
+/staff/staff2 / 301
+/staff/staff2/ / 301
+/staff/staff3 / 301
+/staff/staff3/ / 301
+/blog-categories/category-1 /blog/ 301
+/blog-categories/category-1/ /blog/ 301

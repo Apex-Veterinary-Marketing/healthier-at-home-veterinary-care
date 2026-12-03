@@ -69,3 +69,13 @@ main#main-content { display: contents; }
     max-height: min(80dvh, calc(100dvh - 8em));
   }
 }
+
+/* QA 2026-12-03: one H1 per page. These headings were H1s on Webflow and are now H2s; the site's
+   h2 rule sets line-height 1.25 where h1 has 1, so restore it to keep the exact same look. */
+h2.qa-blog-hero-title,
+h2.staff-name,
+h2.heading-41,
+h2.service-link-heading,
+.services-content-rt h2.qa-rt-h1 {
+  line-height: 1;
+}

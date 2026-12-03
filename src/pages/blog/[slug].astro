@@ -26,9 +26,12 @@ const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replac
 const isHtml = post.data.bodyFormat === "html";
 const body = isHtml ? withTrackingPhone(await unlinkScheduledArticles(post.body ?? ""), site) : "";
 const { Content } = await render(post);
+// QA: the post body has its own H1 on most posts, so the hero title steps down to a look-alike H2.
+const bodyHasH1 = /<h1[\s>]|^#\s/m.test(post.body ?? "");
 
 const html = prepare(
   postTemplate
+    .replace('<h1 class="display-1 blog-title">{{TITLE}}</h1>', bodyHasH1 ? '<h2 class="display-1 blog-title qa-blog-hero-title">{{TITLE}}</h2>' : '<h1 class="display-1 blog-title">{{TITLE}}</h1>')
     .replace("{{TITLE}}", esc(post.data.name))
     .replace("{{DATE}}", wfPostDate(post))
     .replace(

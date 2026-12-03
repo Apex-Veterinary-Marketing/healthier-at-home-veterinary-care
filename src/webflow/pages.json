@@ -12,12 +12,6 @@
     "description": "We Provide Exceptional Veterinary Care Services in Dayton, OH. Call or Visit Us Today An Make Your Appointment!",
     "pageId": "698a00bb9e8bd520448381f3"
   },
-  "/blog-categories/category-1": {
-    "file": "blog-categories__category-1.html",
-    "title": "Healthier At Home Veterinary Care",
-    "description": "",
-    "pageId": "698a00bb9e8bd520448381f9"
-  },
   "/blog": {
     "file": "blog.html",
     "title": "News | The Latest in Vet Care in Dayton, OH | Healthier At Home Veterinary Care",
@@ -60,24 +54,6 @@
     "title": "Photo Gallery I Healthier At Home Veterinary Care in Dayton, OH",
     "description": "Bringing Care Right to Your Home! We Are Dedicated to Providing Top-Notch Care For Your Pets. Call Us Today To Schedule Your Appointment!",
     "pageId": "698a00bb9e8bd52044838205"
-  },
-  "/practice-information/practice": {
-    "file": "practice-information__practice.html",
-    "title": "Healthier At Home Veterinary Care",
-    "description": "",
-    "pageId": "698a00bb9e8bd520448381fb"
-  },
-  "/practice-social-links/facebook": {
-    "file": "practice-social-links__facebook.html",
-    "title": "Healthier At Home Veterinary Care",
-    "description": "",
-    "pageId": "698a00bb9e8bd520448381fc"
-  },
-  "/practice-social-links/google": {
-    "file": "practice-social-links__google.html",
-    "title": "Healthier At Home Veterinary Care",
-    "description": "",
-    "pageId": "698a00bb9e8bd520448381fc"
   },
   "/search": {
     "file": "search.html",
@@ -157,24 +133,6 @@
     "title": "Healthier At Home Veterinary Care - Vaccinations",
     "description": "Protect your pet with expert, convenient pet vaccinations in Dayton, OH from Healthier at Home Veterinary Care—mobile, stress-free, in-home service.",
     "pageId": "698a00bb9e8bd520448381fd"
-  },
-  "/staff/staff": {
-    "file": "staff__staff.html",
-    "title": "Healthier At Home Veterinary Care",
-    "description": "",
-    "pageId": "698a00bb9e8bd520448381ff"
-  },
-  "/staff/staff2": {
-    "file": "staff__staff2.html",
-    "title": "Healthier At Home Veterinary Care",
-    "description": "",
-    "pageId": "698a00bb9e8bd520448381ff"
-  },
-  "/staff/staff3": {
-    "file": "staff__staff3.html",
-    "title": "Healthier At Home Veterinary Care",
-    "description": "",
-    "pageId": "698a00bb9e8bd520448381ff"
   },
   "/why-choose-us": {
     "file": "why-choose-us.html",
